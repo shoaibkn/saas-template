@@ -146,13 +146,15 @@ export default function Home() {
               {HERO.buttons.secondary.text}
             </Button>
           </motion.div>
-          <Image
-            className="rounded-lg mx-auto mt-12"
-            src="/app-screenshot.png"
-            alt="Hero Image"
-            width={1000}
-            height={1000}
-          />
+          <motion.div {...ANIMATIONS.hero.image}>
+            <Image
+              className="rounded-lg mx-auto mt-12"
+              src="/app-screenshot.png"
+              alt="Hero Image"
+              width={1000}
+              height={1000}
+            />
+          </motion.div>
         </div>
       </section>
 
